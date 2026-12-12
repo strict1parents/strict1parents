@@ -1,10 +1,10 @@
-<h1 align="left">/home/hara</h1>
+<!--<h1 align="left">/home/hara</h1>-->
 
 
 ###
 
 <p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHZ1emNvM2FqZ3BrZW9qc2I2MjIxaG81c210MHdzamtmdmdyMWppcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iQHDtnUZ7gxI4/giphy.gif" 
+  <img src="./3.jpg" 
        alt=".." 
        />
 </p>
