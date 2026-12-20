@@ -4,7 +4,13 @@
 ###
 
 <p align="center">
-  <img src="./3.jpg" 
+  <img src="./banner1.jpg" 
+       alt=".." 
+       />
+  <img src="./banner2.jpg" 
+       alt=".." 
+       />
+  <img src="./banner3.jpg" 
        alt=".." 
        />
 </p>
@@ -21,8 +27,6 @@
 
 ###
 
-![fuck this light snake](https://raw.githubusercontent.com/strict1parents/strict1parents/output/snake.svg#gh-light-mode-only)
-![fuck this dark snake](https://raw.githubusercontent.com/strict1parents/strict1parents/output/snake-dark.svg#gh-dark-mode-only)
 
 
 ###
